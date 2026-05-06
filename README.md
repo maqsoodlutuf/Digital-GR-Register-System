@@ -1,4 +1,9 @@
 README.md
+
+## Group Members
+
+1. Name: Maqsood Ali — CMS ID: 023-25-0530 — Section: D  
+(Solo Project / Individual Submission)
 # Digital GR Register System
 
 ## Project Description
